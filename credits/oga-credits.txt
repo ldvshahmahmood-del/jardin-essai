@@ -26,3 +26,12 @@ Lamp posts
   "LPC Lamp Posts Rework" by Curt, Sharm (Lanea Zimmerman), William.Thompsonj and mold, OGA-BY 3.0.
   Modified: glass recoloured.
   https://opengameart.org/content/lpc-lamp-posts-rework
+
+Zombies (skin recoloured to grey-green)
+  Body (OGA-BY 3.0): Stephen "Redshrike" Challener, Johannes Sjolund (wulax), Sander Frenken (castelonia),
+  Benjamin K. Smith (BenCreating), bluecarrot16.
+  Head (CC-BY-SA 3.0 / GPL 3.0): bluecarrot16, Benjamin K. Smith (BenCreating), Sander Frenken (castelonia),
+  Stephen "Redshrike" Challener. The head sheets (assets/lpc/zombie_head/) stay under CC-BY-SA 3.0.
+  https://opengameart.org/content/lpc-zombie
+  https://opengameart.org/content/lpc-character-bases
+  https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator
