@@ -1,0 +1,28 @@
+Stone guardian
+  "[LPC] Golem" by Stephen "Redshrike" Challener (graphic artist), William.Thompsonj (contributor)
+  https://opengameart.org/content/lpc-golem
+  Licence used: OGA-BY 3.0. Modified: recoloured to stone and moss, shown at twice the size.
+
+Man-eating flower
+  "[LPC] Monsters" by Charles Sanchez (CharlesGabriel), bagzie, and bluecarrot16
+  https://opengameart.org/content/lpc-monsters
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles
+  License: CC-BY-SA 3.0+ or GPL 3.0+. Modified: petals recoloured. The modified image
+  (assets/creatures/thornling.png) is shared under CC-BY-SA 3.0.
+
+Duck
+  "cute duck animated set" by kotnaszynce, CC0
+  https://opengameart.org/content/cute-duck-animated-set
+
+Chests
+  "Treasure chests, 32x32 and 16x16" by Blarumyrran, CC0
+  https://opengameart.org/content/treasure-chests-32x32-and-16x16
+
+Signpost
+  "LPC Sign Post" by Nemisys, OGA-BY 3.0. Modified: rearranged.
+  https://opengameart.org/content/lpc-sign-post
+
+Lamp posts
+  "LPC Lamp Posts Rework" by Curt, Sharm (Lanea Zimmerman), William.Thompsonj and mold, OGA-BY 3.0.
+  Modified: glass recoloured.
+  https://opengameart.org/content/lpc-lamp-posts-rework
