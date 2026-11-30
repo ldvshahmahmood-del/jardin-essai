@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "portraits": {
+    "azka": {
+      "full": "azka.webp",
+      "bust": "azka_bust.webp"
+    },
+    "badar": {
+      "full": "badar.webp",
+      "bust": "badar_bust.webp"
+    },
+    "baraa": {
+      "full": "baraa.webp",
+      "bust": "baraa_bust.webp"
+    },
+    "chafaa": {
+      "full": "chafaa.webp",
+      "bust": "chafaa_bust.webp"
+    },
+    "jamal": {
+      "full": "jamal.webp",
+      "bust": "jamal_bust.webp"
+    },
+    "mahmood": {
+      "full": "mahmood.webp",
+      "bust": "mahmood_bust.webp"
+    },
+    "rabi": {
+      "full": "rabi.webp",
+      "bust": "rabi_bust.webp"
+    },
+    "usama": {
+      "full": "usama.webp",
+      "bust": "usama_bust.webp"
+    },
+    "wageeh": {
+      "full": "wageeh.webp",
+      "bust": "wageeh_bust.webp"
+    }
+  }
+}
